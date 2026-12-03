@@ -1,0 +1,2203 @@
+<!DOCTYPE html>
+<html lang="id"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNjI3NjgwNDc3OTM5MDQ1ODg4MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2JhMGZhNjk0Y2RhZDM3NmJfaW5kZXguaHRtbC02ODcifSwiZXhwIjoxNzk2MzM0ODE1LCJpYXQiOjE3OTYzMzEyMTUsImFsZyI6IlJTMjU2In0.SFOYyy9T6M0oBD0mQm8n2W14FrQyuzCjVqZL0PPzyRip01cc9_df0jLnUB18wntIHk-I9Oly5yGLJRRuJ9yE0y-jwRiE0If-MvYMKHaJgPuEdhqvsacKVW_CThHU6F0_ki16V4McZalA06TGVofQp9SX_hAnMrQBrR4_WEKRzjVI0amY26B5ha2bRCjhsZY6G_wGXyTu62DF3d-cM1-4kiJXoOuWub3cRcoRxWD-t_M3eI6HPj4_6vkVrHuR9h8kNzoS0yicpoGofisW1p49XGv8B7UFigPFLcJL_h5kIAv7mYmw9zX74O8bAQFw82uXBNx5gUl7Z66SBFM352CyhA","c_ba0fa694cdad376b_index.html-687")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Abby Erlangga Satria Perdana — Motion Portfolio '26</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Instrument Serif, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#0B0C0E',
+            surface: '#14161B',
+            cream: '#F5F2EB',
+            terracotta: '#C85A32',
+            amberglass: '#E69D35',
+            hydro: '#2D7FF9',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: #0b0c0e;
+      color: #f5f2eb;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      user-select: none;
+    }
+
+    /* Strict 3-Tier Vertical Flex Viewport */
+    .app-shell {
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background-color: #0b0c0e;
+      color: #f5f2eb;
+    }
+
+    /* Architectural Blueprint Hairline Grid */
+    .arch-grid {
+      background-size: 36px 36px;
+      background-image:
+        linear-gradient(to right, rgba(245, 242, 235, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 242, 235, 0.038) 1px, transparent 1px);
+    }
+
+    /* Hide scrollbar for clean horizontal chapter strip */
+    .no-scrollbar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Kinetic Scene Reveal */
+    @keyframes revealUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    .animate-reveal {
+      animation: revealUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* CAD Crosshair Pulse */
+    @keyframes cadSweep {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
+    }
+    .cad-pulse {
+      animation: cadSweep 2.6s ease-in-out infinite;
+    }
+
+    /* Mobile-Safe Timeline Row & Centered Glowing Scrubber Thumb */
+    .timeline-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: nowrap;
+      width: 100%;
+    }
+
+    .track-wrap {
+      position: relative;
+      flex: 1;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      touch-action: none;
+    }
+
+    .track-rail {
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(245, 242, 235, 0.14);
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .track-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #c85a32 0%, #e69d35 65%, #f5f2eb 100%);
+      border-radius: 999px;
+    }
+
+    .scrubber-thumb {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      transform: translate(-50%, -50%);
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #e69d35;
+      border: 2px solid #0b0c0e;
+      box-shadow: 0 0 12px rgba(230, 157, 53, 0.9);
+      pointer-events: none;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-3{bottom:0.75rem}.left-3{left:0.75rem}.right-3{right:0.75rem}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mt-0\.5{margin-top:0.125rem}.mt-3\.5{margin-top:0.875rem}.mt-4{margin-top:1rem}.mt-2{margin-top:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mt-1{margin-top:0.25rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/5\]{aspect-ratio:4/5}.h-1{height:0.25rem}.h-1\.5{height:0.375rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-8{height:2rem}.h-full{height:100%}.min-h-0{min-height:0px}.min-h-full{min-height:100%}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-8{width:2rem}.w-\[2px\]{width:2px}.w-full{width:100%}.w-48{width:12rem}.min-w-0{min-width:0px}.max-w-\[460px\]{max-width:460px}.max-w-\[760px\]{max-width:760px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.shrink-0{flex-shrink:0}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-\[2px\]{gap:2px}.gap-5{gap:1.25rem}.gap-2\.5{gap:0.625rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-\[20px\]{border-radius:20px}.rounded-lg{border-radius:0.5rem}.rounded{border-radius:0.25rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-terracotta\/45{border-color:rgb(200 90 50 / 0.45)}.border-amberglass\/45{border-color:rgb(230 157 53 / 0.45)}.border-terracotta\/30{border-color:rgb(200 90 50 / 0.3)}.border-terracotta\/35{border-color:rgb(200 90 50 / 0.35)}.bg-amberglass{--tw-bg-opacity:1;background-color:rgb(230 157 53 / var(--tw-bg-opacity, 1))}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-cream{--tw-bg-opacity:1;background-color:rgb(245 242 235 / var(--tw-bg-opacity, 1))}.bg-obsidian{--tw-bg-opacity:1;background-color:rgb(11 12 14 / var(--tw-bg-opacity, 1))}.bg-obsidian\/95{background-color:rgb(11 12 14 / 0.95)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(20 22 27 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-terracotta\/20{background-color:rgb(200 90 50 / 0.2)}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-amberglass\/20{background-color:rgb(230 157 53 / 0.2)}.bg-surface\/95{background-color:rgb(20 22 27 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-amberglass\/80{--tw-gradient-from:rgb(230 157 53 / 0.8) var(--tw-gradient-from-position);--tw-gradient-to:rgb(230 157 53 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-obsidian\/85{--tw-gradient-from:rgb(11 12 14 / 0.85) var(--tw-gradient-from-position);--tw-gradient-to:rgb(11 12 14 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-terracotta\/70{--tw-gradient-to:rgb(200 90 50 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(200 90 50 / 0.7) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-transparent{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.to-white\/15{--tw-gradient-to:rgb(255 255 255 / 0.15) var(--tw-gradient-to-position)}.fill-current{fill:currentColor}.object-cover{object-fit:cover}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pb-3{padding-bottom:0.75rem}.pb-3\.5{padding-bottom:0.875rem}.pl-4{padding-left:1rem}.pt-2{padding-top:0.5rem}.pt-2\.5{padding-top:0.625rem}.pt-1{padding-top:0.25rem}.pt-0\.5{padding-top:0.125rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:JetBrains Mono, monospace}.font-serif{font-family:Instrument Serif, Georgia, serif}.font-sans{font-family:Plus Jakarta Sans, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[9px\]{font-size:9px}.text-5xl{font-size:3rem;line-height:1}.font-bold{font-weight:700}.font-semibold{font-weight:600}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.italic{font-style:italic}.not-italic{font-style:normal}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-\[1\.03\]{line-height:1.03}.leading-tight{line-height:1.25}.leading-none{line-height:1}.leading-snug{line-height:1.375}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.tracking-tight{letter-spacing:-0.025em}.tracking-\[0\.18em\]{letter-spacing:0.18em}.text-amberglass{--tw-text-opacity:1;color:rgb(230 157 53 / var(--tw-text-opacity, 1))}.text-cream{--tw-text-opacity:1;color:rgb(245 242 235 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-neutral-300{--tw-text-opacity:1;color:rgb(212 212 212 / var(--tw-text-opacity, 1))}.text-neutral-400{--tw-text-opacity:1;color:rgb(163 163 163 / var(--tw-text-opacity, 1))}.text-neutral-500{--tw-text-opacity:1;color:rgb(115 115 115 / var(--tw-text-opacity, 1))}.text-obsidian{--tw-text-opacity:1;color:rgb(11 12 14 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amberglass\/95{color:rgb(230 157 53 / 0.95)}.text-cream\/80{color:rgb(245 242 235 / 0.8)}.text-terracotta{--tw-text-opacity:1;color:rgb(200 90 50 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.opacity-35{opacity:0.35}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_24px_60px_rgba\(200\2c 90\2c 50\2c 0\.28\)\]{--tw-shadow:0 24px 60px rgba(200,90,50,0.28);--tw-shadow-colored:0 24px 60px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-700{transition-duration:700ms}.duration-75{transition-duration:75ms}.hover\:bg-amberglass:hover{--tw-bg-opacity:1;background-color:rgb(230 157 53 / var(--tw-bg-opacity, 1))}.hover\:bg-cream:hover{--tw-bg-opacity:1;background-color:rgb(245 242 235 / var(--tw-bg-opacity, 1))}.hover\:bg-terracotta:hover{--tw-bg-opacity:1;background-color:rgb(200 90 50 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:text-obsidian:hover{--tw-text-opacity:1;color:rgb(11 12 14 / var(--tw-text-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:inline-block{display:inline-block}.sm\:w-56{width:14rem}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:gap-2{gap:0.5rem}.sm\:gap-7{gap:1.75rem}.sm\:p-6{padding:1.5rem}.sm\:p-5{padding:1.25rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-\[11px\]{font-size:11px}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width: 768px){.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:max-w-\[760px\]{max-width:760px}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:justify-start{justify-content:flex-start}.md\:justify-center{justify-content:center}.md\:text-left{text-align:left}}</style></head>
+<body>
+  <!-- Primary Audio Engine: Attempts ./snaptik_7714548533734411540_hd.mp4 on Vercel, falls back to 104 BPM R&B/Chill WAV -->
+  <audio id="bgm" loop="" preload="auto" playsinline="" src="blob:https://240t48xkxme2p3obpp52vdb09s59aualfm528hghbijoc5qqhe-h1033611866.scf.usercontent.goog/fdd26bbb-34f4-414b-b56e-cbfd40a593d7"></audio>
+
+  <!-- Hidden Local File Input for Instant In-Preview Photo/Video Testing -->
+  <input id="localMediaInput" type="file" accept="image/*,video/*,audio/*" multiple="" class="hidden">
+
+  <div class="app-shell">
+    <!-- ==================== TIER 1: TOP HUD ==================== -->
+    <header class="flex-shrink-0 flex items-center justify-between gap-2 px-3.5 sm:px-6 py-2.5 border-b border-white/10 bg-obsidian/95 backdrop-blur-md z-30">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-2 h-2 rounded-full bg-amberglass shrink-0 animate-pulse"></span>
+        <span class="font-mono text-[11px] sm:text-xs font-bold tracking-wider uppercase truncate text-cream">
+          AE // '26
+        </span>
+        <span class="hidden sm:inline-block font-mono text-[11px] text-neutral-400">
+          • SEMARANG 06°59'S 110°25'E
+        </span>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <!-- BGM Toggle -->
+        <button id="bgmToggleBtn" type="button" title="Toggle Background Music" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-full font-mono text-[10px] sm:text-[11px] font-bold uppercase whitespace-nowrap transition-transform active:scale-95 cursor-pointer bg-amberglass text-obsidian">
+          <span class="flex items-end gap-[2px] h-2.5" aria-hidden="true">
+            <span id="eq1" class="w-[2px] h-1.5 rounded-full transition-all duration-75 bg-obsidian" style="height: 8.439728px;"></span>
+            <span id="eq2" class="w-[2px] h-2.5 rounded-full transition-all duration-75 bg-obsidian" style="height: 11.477285px;"></span>
+            <span id="eq3" class="w-[2px] h-1 rounded-full transition-all duration-75 bg-obsidian" style="height: 3.580347px;"></span>
+          </span>
+          <span id="bgmLabel">BGM ON</span>
+        </button>
+
+        <!-- + MEDIA Button -->
+        <button id="loadMediaBtn" type="button" title="Muat Foto IMG_4230.jpeg atau Video Lagu dari Perangkat" class="flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-cream border border-white/15 font-mono text-[10px] sm:text-[11px] font-semibold uppercase whitespace-nowrap transition-colors cursor-pointer">
+          <span>+ MEDIA</span>
+        </button>
+
+        <!-- VERCEL Button -->
+        <button id="openVercelBtn" type="button" class="flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-cream hover:bg-amberglass text-obsidian font-mono text-[10px] sm:text-[11px] font-bold uppercase whitespace-nowrap transition-colors cursor-pointer">
+          <svg class="w-2.5 h-2.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L2 19.777h20L12 2z"></path>
+          </svg>
+          <span>VERCEL</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== TIER 2: CENTER MOTION STAGE ==================== -->
+    <main id="centerStage" class="flex-1 min-h-0 overflow-y-auto relative px-4 py-4 sm:px-6 sm:py-6 bg-obsidian arch-grid">
+      <!-- Ambient Radial Glow -->
+      <div id="ambientGlow" class="pointer-events-none fixed inset-0 opacity-35 transition-all duration-700" style="background: radial-gradient(circle at 25% 25%, rgba(230, 157, 53, 0.32), transparent 55%), radial-gradient(circle at 80% 75%, rgba(200, 90, 50, 0.28), transparent 50%);"></div>
+
+      <div class="relative z-10 min-h-full w-full max-w-[460px] md:max-w-[760px] mx-auto flex flex-col justify-center">
+        <div id="stage" class="w-full"><div class="animate-reveal space-y-3.5">  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-1">    <div>      <span class="inline-block px-2.5 py-0.5 rounded-full bg-amberglass/20 border border-amberglass/45 font-mono text-[10px] text-amberglass uppercase tracking-widest mb-1">        02 // INFRASTRUKTUR &amp; KARIMATA GENERAL CONTRACTOR      </span>      <h2 class="font-serif italic text-cream leading-none" style="font-size: clamp(1.75rem, 4.2vw, 3rem);">        Track Record Proyek      </h2>    </div>    <span class="font-mono text-[10px] text-neutral-400">TAP KARTU UNTUK DETAIL</span>  </div>  <div>    <div class="font-mono text-[9px] text-amberglass uppercase tracking-widest mb-1.5">INFRASTRUKTUR &amp; SUMBER DAYA AIR (DRAFTING, 3D &amp; RAB)</div>    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5"><button type="button" data-project-id="di-madiun" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-white/15 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-amberglass uppercase tracking-wider">INFRA // 01 • Daerah Irigasi Madiun</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">D.I Madiun</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Detail Engineering Drafting, 3D modeling &amp; perhitungan volume/RAB.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoCAD</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">SketchUp</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoRAB</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">RAB Excel</span>  </div></button><button type="button" data-project-id="kit-batang" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-white/15 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-amberglass uppercase tracking-wider">INFRA // 02 • BBWS Pemali-Juana</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">Reservoir KIT Batang BBWS Pemali-Juana</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Penyusunan gambar kerja teknis, pemodelan 3D &amp; estimasi RAB reservoir.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoCAD</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">SketchUp</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoRAB</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">RAB Excel</span>  </div></button><button type="button" data-project-id="bengawan-solo" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-white/15 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-amberglass uppercase tracking-wider">INFRA // 03 • BBWS Bengawan Solo</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">Floodway BBWS Bengawan Solo</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Technical drafting saluran pengendali banjir, model 3D &amp; RAB.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoCAD</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">SketchUp</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">AutoRAB</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">RAB Excel</span>  </div></button></div>  </div>  <div>    <div class="font-mono text-[9px] text-terracotta uppercase tracking-widest mb-1.5">ISMAYA GROUP — KOORDINASI &amp; PENGAWASAN BY KARIMATA GC</div>    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5"><button type="button" data-project-id="osteria-gia" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-terracotta/35 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-terracotta uppercase tracking-wider">ISMAYA // 04 • KARIMATA GC</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">Osteria GIA Ismaya</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Koordinasi lintas tim &amp; pengawasan eksekusi proyek lapangan.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Karimata GC</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Koordinasi Proyek</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Pengawasan Lapangan</span>  </div></button><button type="button" data-project-id="djournal" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-terracotta/35 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-terracotta uppercase tracking-wider">ISMAYA // 05 • KARIMATA GC</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">Djournal Ismaya</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Koordinasi vendor, jadwal kerja lapangan &amp; pengawasan mutu proyek.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Karimata GC</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Koordinasi Proyek</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Pengawasan Lapangan</span>  </div></button><button type="button" data-project-id="skola" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-terracotta/35 transition-all cursor-pointer flex flex-col justify-between gap-2">  <div>    <div class="font-mono text-[9px] text-terracotta uppercase tracking-wider">ISMAYA // 06 • KARIMATA GC</div>    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">Skola Ismaya</div>    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">Koordinasi teknis lapangan &amp; pengawasan progres konstruksi proyek.</div>  </div>  <div class="flex flex-wrap gap-1 pt-0.5"><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Karimata GC</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Koordinasi Proyek</span><span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">Pengawasan Lapangan</span>  </div></button></div>  </div></div></div>
+      </div>
+    </main>
+
+    <!-- ==================== TIER 3: BOTTOM CONTROL DOCK ==================== -->
+    <footer class="flex-shrink-0 px-3.5 sm:px-6 pt-2.5 pb-3 bg-obsidian/95 border-t border-white/10 backdrop-blur-md z-30 flex flex-col gap-2">
+      <!-- Row 1: Chapter Pills -->
+      <nav aria-label="Act Chapters" class="no-scrollbar flex items-center md:justify-center gap-1.5 overflow-x-auto whitespace-nowrap">
+        <button type="button" data-seek="0" class="act-pill px-2.5 py-1 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 transition-colors cursor-pointer bg-white/10 text-cream">
+          01 IDENTITY
+        </button>
+        <button type="button" data-seek="6" class="act-pill px-2.5 py-1 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 transition-colors cursor-pointer bg-amberglass text-obsidian">
+          02 PROYEK &amp; KARIMATA
+        </button>
+        <button type="button" data-seek="13.5" class="act-pill px-2.5 py-1 rounded-full bg-white/10 text-cream font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 transition-colors cursor-pointer">
+          03 TECHNICAL STACK
+        </button>
+        <button type="button" data-seek="19.5" class="act-pill px-2.5 py-1 rounded-full bg-white/10 text-cream font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 transition-colors cursor-pointer">
+          04 DIGITAL &amp; GROWTH
+        </button>
+        <button type="button" data-seek="25" class="act-pill px-2.5 py-1 rounded-full bg-white/10 text-cream font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 transition-colors cursor-pointer">
+          05 FINALE
+        </button>
+      </nav>
+
+      <!-- Row 2: Single-Line Playback Bar (Mobile-Safe Scrubber) -->
+      <div class="max-w-[760px] w-full mx-auto timeline-row">
+        <button id="playPauseBtn" type="button" aria-label="Play atau Pause" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-amberglass hover:text-obsidian text-cream flex items-center justify-center shrink-0 transition-colors cursor-pointer">
+          <svg id="iconPause" class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path>
+          </svg>
+          <svg id="iconPlay" class="w-3.5 h-3.5 fill-current hidden" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"></path>
+          </svg>
+        </button>
+
+        <div id="trackWrap" class="track-wrap" role="slider" aria-label="Timeline Scrubber" aria-valuemin="0" aria-valuemax="30" aria-valuenow="7.8" tabindex="0">
+          <div class="track-rail">
+            <div id="trackFill" class="track-fill" style="width: 26.086667%;"></div>
+          </div>
+          <div id="scrubberThumb" class="scrubber-thumb" style="left: 26.086667%;"></div>
+        </div>
+
+        <span id="timeReadout" class="font-mono text-[10px] sm:text-xs text-neutral-300 tabular-nums shrink-0">07.8s / 30.0s</span>
+
+        <button id="replayBtn" type="button" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-cream hover:text-obsidian font-mono text-[10px] font-bold uppercase shrink-0 transition-colors cursor-pointer">
+          ↻ REPLAY
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== DEPLOY VERCEL MODAL ==================== -->
+  <div id="vercelModal" class="fixed inset-0 z-50 items-center justify-center p-4 bg-black/80 backdrop-blur-md flex" role="dialog" aria-modal="true">
+    <div class="w-full max-w-lg rounded-3xl bg-surface text-cream border border-white/15 p-5 sm:p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3.5">
+        <div>
+          <div class="flex items-center gap-1.5 font-mono text-[10px] text-amberglass uppercase tracking-widest">
+            <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
+              <path d="M12 2L2 19.777h20L12 2z"></path>
+            </svg>
+            <span>VERCEL STATIC DEPLOYMENT</span>
+          </div>
+          <h3 class="font-serif italic text-2xl sm:text-3xl text-cream mt-0.5">
+            Deploy Portofolio ke Vercel
+          </h3>
+        </div>
+        <button id="closeVercelBtn" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center text-sm cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-3.5 text-xs sm:text-sm text-neutral-300 leading-relaxed">
+        <p>
+          Taruh ketiga file berikut dalam <strong class="text-cream">1 folder yang sama</strong> sebelum upload ke Vercel agar foto asli dan lagu video lo langsung jalan otomatis:
+        </p>
+
+        <div class="p-3.5 rounded-2xl bg-obsidian border border-white/10 font-mono text-[11px] space-y-1.5">
+          <div class="text-amberglass font-bold">📁 portofolio-abby/</div>
+          <div class="pl-4 text-cream">├── index.html <span class="text-neutral-500">(file ini)</span></div>
+          <div class="pl-4 text-cream">├── IMG_4230.jpeg <span class="text-neutral-500">(foto potret lo)</span></div>
+          <div class="pl-4 text-cream">└── snaptik_7714548533734411540_hd.mp4 <span class="text-neutral-500">(audio video lo)</span></div>
+        </div>
+
+        <ol class="space-y-1.5 font-mono text-[11px] text-neutral-300">
+          <li><span class="text-amberglass font-bold">01.</span> Klik <strong class="text-white">Download index.html</strong> di bawah dan simpan ke folder tersebut.</li>
+          <li><span class="text-amberglass font-bold">02.</span> Buka <span class="text-white underline">vercel.com/new</span> lalu drag-and-drop seluruh folder-nya (atau jalankan <span class="text-amberglass">npx vercel --prod</span>).</li>
+        </ol>
+
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button id="downloadIndexBtn" type="button" class="px-4 py-2.5 rounded-full bg-amberglass hover:bg-cream text-obsidian font-mono text-xs font-bold uppercase tracking-wider shadow-lg transition-all cursor-pointer active:scale-95">
+            ⬇ Download index.html
+          </button>
+          <span id="downloadStatus" class="font-mono text-[11px] text-emerald-400 hidden">
+            ✓ index.html tersimpan!
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PROJECT DETAIL INSPECTOR MODAL ==================== -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md" role="dialog" aria-modal="true">
+    <div class="w-full max-w-md rounded-3xl bg-surface text-cream border border-white/15 p-5 sm:p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 border-b border-white/10 pb-3">
+        <div>
+          <div id="detailTag" class="font-mono text-[10px] text-amberglass uppercase tracking-widest">
+            PROJECT DOSSIER
+          </div>
+          <h3 id="detailTitle" class="font-serif italic text-2xl sm:text-3xl text-cream mt-0.5">
+            Project Title
+          </h3>
+        </div>
+        <button id="closeDetailBtn" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center text-sm cursor-pointer">
+          ✕
+        </button>
+      </div>
+      <p id="detailBody" class="mt-3.5 text-xs sm:text-sm text-neutral-300 leading-relaxed"></p>
+      <div id="detailChips" class="mt-4 flex flex-wrap gap-1.5 font-mono text-[10px]"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =========================================================================
+         1. PORTFOLIO DATA (6 PROJECTS & TECHNICAL STACK)
+         ========================================================================= */
+      const INFRA_PROJECTS = [
+        {
+          id: 'di-madiun',
+          code: 'INFRA // 01',
+          subtitle: 'INFRASTRUKTUR // 01 // DAERAH IRIGASI',
+          title: 'D.I Madiun',
+          category: 'Daerah Irigasi Madiun',
+          shortDesc: 'Detail Engineering Drafting, 3D modeling & perhitungan volume/RAB.',
+          summary:
+            'Penyusunan Detail Engineering Drafting, pemodelan struktur 3D, serta perhitungan volume pekerjaan dan Rencana Anggaran Biaya (RAB) pada proyek Daerah Irigasi Madiun.',
+          tools: ['AutoCAD', 'SketchUp', 'AutoRAB', 'RAB Excel'],
+        },
+        {
+          id: 'kit-batang',
+          code: 'INFRA // 02',
+          subtitle: 'INFRASTRUKTUR // 02 // BBWS PEMALI-JUANA',
+          title: 'Reservoir KIT Batang BBWS Pemali-Juana',
+          category: 'BBWS Pemali-Juana',
+          shortDesc: 'Penyusunan gambar kerja teknis, pemodelan 3D & estimasi RAB reservoir.',
+          summary:
+            'Penyusunan gambar kerja teknis, pemodelan 3D, dan estimasi RAB proyek reservoir Kawasan Industri Terpadu (KIT) Batang di bawah BBWS Pemali-Juana.',
+          tools: ['AutoCAD', 'SketchUp', 'AutoRAB', 'RAB Excel'],
+        },
+        {
+          id: 'bengawan-solo',
+          code: 'INFRA // 03',
+          subtitle: 'INFRASTRUKTUR // 03 // BBWS BENGAWAN SOLO',
+          title: 'Floodway BBWS Bengawan Solo',
+          category: 'BBWS Bengawan Solo',
+          shortDesc: 'Technical drafting saluran pengendali banjir, model 3D & RAB.',
+          summary:
+            'Technical drafting saluran pengendali banjir, pemodelan struktur 3D, serta perhitungan Rencana Anggaran Biaya (RAB) konstruksi pada proyek Floodway BBWS Bengawan Solo.',
+          tools: ['AutoCAD', 'SketchUp', 'AutoRAB', 'RAB Excel'],
+        },
+      ];
+
+      const ISMAYA_PROJECTS = [
+        {
+          id: 'osteria-gia',
+          code: 'ISMAYA // 04',
+          subtitle: 'ISMAYA // 04 // KARIMATA GENERAL CONTRACTOR',
+          title: 'Osteria GIA Ismaya',
+          category: 'Karimata GC',
+          shortDesc: 'Koordinasi lintas tim & pengawasan eksekusi proyek lapangan.',
+          summary:
+            'Koordinasi lintas tim dan pengawasan eksekusi proyek lapangan secara menyeluruh oleh Karimata General Contractor untuk memastikan ketepatan standar kualitas dan jadwal proyek Osteria GIA Ismaya.',
+          tools: ['Karimata GC', 'Koordinasi Proyek', 'Pengawasan Lapangan'],
+        },
+        {
+          id: 'djournal',
+          code: 'ISMAYA // 05',
+          subtitle: 'ISMAYA // 05 // KARIMATA GENERAL CONTRACTOR',
+          title: 'Djournal Ismaya',
+          category: 'Karimata GC',
+          shortDesc: 'Koordinasi vendor, jadwal kerja lapangan & pengawasan mutu proyek.',
+          summary:
+            'Koordinasi vendor, pengaturan jadwal kerja lapangan, serta pengawasan mutu eksekusi proyek oleh Karimata General Contractor pada outlet Djournal Ismaya.',
+          tools: ['Karimata GC', 'Koordinasi Proyek', 'Pengawasan Lapangan'],
+        },
+        {
+          id: 'skola',
+          code: 'ISMAYA // 06',
+          subtitle: 'ISMAYA // 06 // KARIMATA GENERAL CONTRACTOR',
+          title: 'Skola Ismaya',
+          category: 'Karimata GC',
+          shortDesc: 'Koordinasi teknis lapangan & pengawasan progres konstruksi proyek.',
+          summary:
+            'Koordinasi teknis lapangan dan pengawasan progres konstruksi harian oleh Karimata General Contractor untuk proyek Skola Ismaya.',
+          tools: ['Karimata GC', 'Koordinasi Proyek', 'Pengawasan Lapangan'],
+        },
+      ];
+
+      const ALL_PROJECTS = [...INFRA_PROJECTS, ...ISMAYA_PROJECTS];
+
+      const ENGINEERING_STACK = [
+        {
+          name: 'AutoCAD',
+          tag: '2D CAD DRAFTING',
+          metric: '0.01mm',
+          desc: 'Shop drawings, potongan melintang saluran, detail penulangan & layout tapak.',
+        },
+        {
+          name: 'SketchUp',
+          tag: '3D STRUCTURAL MODEL',
+          metric: '3D BIM',
+          desc: 'Visualisasi spasial struktur reservoir, elevasi kontur & koordinasi volume.',
+        },
+        {
+          name: 'AutoRAB',
+          tag: 'COST AUTOMATION',
+          metric: 'AHSP',
+          desc: 'Analisa harga satuan pekerjaan otomatis terintegrasi spesifikasi teknis proyek.',
+        },
+        {
+          name: 'RAB Excel',
+          tag: 'BOQ & ESTIMATION',
+          metric: '100% BOQ',
+          desc: 'Rekapitulasi Bill of Quantities, kurva-S bobot pekerjaan & kontrol anggaran.',
+        },
+      ];
+
+      /* =========================================================================
+         2. PORTRAIT PHOTO STATE (AUTO-LOAD ./IMG_4230.jpeg + MONOGRAM FALLBACK)
+         ========================================================================= */
+      let portraitUrl = './IMG_4230.jpeg';
+      let portraitFailed = false;
+
+      window.handlePortraitError = function () {
+        portraitFailed = true;
+        if (activeAct === 1 || activeAct === 5) {
+          renderAct(activeAct);
+        }
+      };
+
+      function getPortraitHTML(compact) {
+        if (!portraitFailed && portraitUrl) {
+          return (
+            '<img src="' +
+            portraitUrl +
+            '" alt="Abby Erlangga Satria Perdana" onerror="window.handlePortraitError()" class="w-full h-full object-cover" />'
+          );
+        }
+
+        if (compact) {
+          return (
+            '<div class="w-full h-full flex items-center justify-center font-serif italic text-xl text-cream" style="background: radial-gradient(circle at 25% 20%, rgba(230, 157, 53, 0.45), transparent 60%), radial-gradient(circle at 80% 85%, rgba(200, 90, 50, 0.55), transparent 60%), #14161B;">' +
+            'AE<span class="text-amberglass">.</span>' +
+            '</div>'
+          );
+        }
+
+        return (
+          '<div class="w-full h-full flex flex-col justify-between p-4 sm:p-5 relative overflow-hidden" style="background: radial-gradient(circle at 20% 15%, rgba(230, 157, 53, 0.42), transparent 55%), radial-gradient(circle at 85% 80%, rgba(200, 90, 50, 0.55), transparent 60%), #14161B;">' +
+          '<div class="flex items-center justify-between font-mono text-[9px] text-amberglass tracking-widest">' +
+          '<span>AE // \'26</span>' +
+          '<span>IMG_4230</span>' +
+          '</div>' +
+          '<div class="my-auto text-center">' +
+          '<div class="font-serif italic text-cream text-5xl sm:text-6xl leading-none tracking-tight">' +
+          'AE<span class="text-amberglass">.</span>' +
+          '</div>' +
+          '<div class="mt-2 font-mono text-[9px] text-cream/80 uppercase tracking-[0.18em]">' +
+          'TAP TO LOAD PHOTO' +
+          '</div>' +
+          '</div>' +
+          '<div class="flex items-center justify-between font-mono text-[9px] text-neutral-300 border-t border-white/15 pt-2">' +
+          '<span>06°59\'S 110°25\'E</span>' +
+          '<span class="text-amberglass">SEMARANG</span>' +
+          '</div>' +
+          '</div>'
+        );
+      }
+
+      /* =========================================================================
+         3. AUDIO ENGINE:
+            - Primary: ./snaptik_7714548533734411540_hd.mp4 on <audio id="bgm">
+            - Fallback onerror: In-memory 30s 104 BPM Melodic R&B / Chill-Electronic WAV
+         ========================================================================= */
+      const bgm = document.getElementById('bgm');
+      const bgmToggleBtn = document.getElementById('bgmToggleBtn');
+      const bgmLabel = document.getElementById('bgmLabel');
+      const eqBars = [
+        document.getElementById('eq1'),
+        document.getElementById('eq2'),
+        document.getElementById('eq3'),
+      ];
+
+      let userMuted = false;
+      let usingFallbackWav = false;
+
+      function createMelodicRnbWavBlobUrl() {
+        const sampleRate = 22050;
+        const durationSec = 30.0;
+        const numSamples = Math.floor(sampleRate * durationSec);
+        const numChannels = 2;
+        const bytesPerSample = 2;
+        const dataSize = numSamples * numChannels * bytesPerSample;
+        const buffer = new ArrayBuffer(44 + dataSize);
+        const view = new DataView(buffer);
+
+        function writeStr(offset, str) {
+          for (let i = 0; i < str.length; i++) {
+            view.setUint8(offset + i, str.charCodeAt(i));
+          }
+        }
+
+        writeStr(0, 'RIFF');
+        view.setUint32(4, 36 + dataSize, true);
+        writeStr(8, 'WAVE');
+        writeStr(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true);
+        view.setUint16(22, numChannels, true);
+        view.setUint32(24, sampleRate, true);
+        view.setUint32(28, sampleRate * numChannels * bytesPerSample, true);
+        view.setUint16(32, numChannels * bytesPerSample, true);
+        view.setUint16(34, 16, true);
+        writeStr(36, 'data');
+        view.setUint32(40, dataSize, true);
+
+        // 104 BPM Warm Melodic R&B / Chill-Electronic Groove
+        const bpm = 104;
+        const beatDur = 60 / bpm;
+        const barDur = beatDur * 4;
+
+        // Soft Rhodes Chords: F#m9 -> Dmaj9 -> Amaj9 -> E6/9
+        const chords = [
+          [185.0, 220.0, 277.18, 329.63, 415.3],
+          [146.83, 185.0, 220.0, 277.18, 329.63],
+          [220.0, 277.18, 329.63, 415.3, 493.88],
+          [164.81, 207.65, 246.94, 277.18, 369.99],
+        ];
+        const bassRoots = [46.25, 36.71, 55.0, 41.2];
+        const leadNotes = [
+          [440.0, 369.99, 440.0, 493.88, 440.0, 369.99, 329.63, 369.99],
+          [415.3, 329.63, 415.3, 440.0, 415.3, 329.63, 277.18, 329.63],
+          [369.99, 293.66, 369.99, 415.3, 369.99, 329.63, 277.18, 293.66],
+          [329.63, 369.99, 415.3, 440.0, 493.88, 440.0, 415.3, 369.99],
+        ];
+
+        const delayLenL = Math.floor(sampleRate * (beatDur * 0.75));
+        const delayLenR = Math.floor(sampleRate * (beatDur * 0.5));
+        const delayBufL = new Float32Array(delayLenL);
+        const delayBufR = new Float32Array(delayLenR);
+        let dIdxL = 0;
+        let dIdxR = 0;
+
+        let seed = 1042026;
+        function randNoise() {
+          seed = (seed * 1664525 + 1013904223) >>> 0;
+          return (seed / 4294967296) * 2 - 1;
+        }
+
+        let offset = 44;
+        for (let i = 0; i < numSamples; i++) {
+          const t = i / sampleRate;
+          const beats = t / beatDur;
+          const barIdx = Math.floor(beats / 4) % 4;
+          const beatInBar = beats % 4;
+          const barTime = beatInBar * beatDur;
+          const eighthIdx = Math.floor(beatInBar * 2) % 8;
+          const eighthTime = (beatInBar * 2 - Math.floor(beatInBar * 2)) * (beatDur * 0.5);
+          const sixteenthTime = (beatInBar * 4 - Math.floor(beatInBar * 4)) * (beatDur * 0.25);
+
+          // Soft Rhodes Electric Piano with gentle sidechain pump
+          const beatFrac = beatInBar - Math.floor(beatInBar);
+          const pump = 0.62 + 0.38 * Math.min(1, beatFrac * 2.5);
+          const chordEnv = Math.min(1, barTime / 0.14) * Math.min(1, (barDur - barTime) / 0.16);
+          const chord = chords[barIdx];
+
+          let keysL = 0;
+          let keysR = 0;
+          for (let c = 0; c < chord.length; c++) {
+            const f = chord[c];
+            const detune = (c % 2 === 0 ? 1 : -1) * 0.0022 * f;
+            keysL += Math.sin(2 * Math.PI * (f + detune) * t) + 0.2 * Math.sin(4 * Math.PI * f * t);
+            keysR += Math.sin(2 * Math.PI * (f - detune) * t) + 0.2 * Math.sin(4 * Math.PI * f * t);
+          }
+          keysL = (keysL / chord.length) * 0.22 * chordEnv * pump;
+          keysR = (keysR / chord.length) * 0.22 * chordEnv * pump;
+
+          // Warm Sub-Bass
+          const subRoot = bassRoots[barIdx];
+          const subTime = beatInBar < 2.5 ? beatInBar * beatDur : (beatInBar - 2.5) * beatDur;
+          const subEnv = Math.min(1, subTime / 0.03) * Math.exp(-subTime * 1.15);
+          const sub = Math.sin(2 * Math.PI * subRoot * t) * 0.33 * subEnv;
+
+          // Soft Kick & Rimshot Groove
+          let kick = 0;
+          if (subTime < 0.22) {
+            const kFreq = 46 + 85 * Math.exp(-subTime * 34);
+            kick = Math.sin(2 * Math.PI * kFreq * subTime) * Math.exp(-subTime * 14) * 0.42;
+          }
+
+          let rim = 0;
+          const rimDist =
+            beatInBar >= 1 && beatInBar < 2
+              ? (beatInBar - 1) * beatDur
+              : beatInBar >= 3
+              ? (beatInBar - 3) * beatDur
+              : 99;
+          const n = randNoise();
+          if (rimDist < 0.18) {
+            rim =
+              Math.sin(2 * Math.PI * 240 * rimDist) * Math.exp(-rimDist * 32) * 0.18 +
+              n * Math.exp(-rimDist * 26) * 0.18;
+          }
+
+          // Gentle Hi-Hat Groove
+          const hatGain = Math.floor(beatInBar * 4) % 2 === 0 ? 0.055 : 0.03;
+          const hat = n * Math.exp(-sixteenthTime * 70) * hatGain;
+
+          // Warm Melodic Pluck Lead + Stereo Delay
+          const leadFreq = leadNotes[barIdx][eighthIdx];
+          const leadEnv = Math.min(1, eighthTime / 0.025) * Math.exp(-eighthTime * 3.1);
+          const lead =
+            (Math.sin(2 * Math.PI * leadFreq * t) * 0.75 +
+              Math.sin(4 * Math.PI * leadFreq * t) * 0.22) *
+            leadEnv *
+            0.18;
+
+          const dL = delayBufL[dIdxL];
+          const dR = delayBufR[dIdxR];
+          delayBufL[dIdxL] = lead + dR * 0.38;
+          delayBufR[dIdxR] = lead + dL * 0.38;
+          dIdxL = (dIdxL + 1) % delayLenL;
+          dIdxR = (dIdxR + 1) % delayLenR;
+
+          const edgeFade = Math.min(1, t / 0.2) * Math.min(1, (durationSec - t) / 0.3);
+          const outL = Math.max(-0.95, Math.min(0.95, (keysL + sub + kick + rim + hat + lead * 0.8 + dL * 0.4) * edgeFade));
+          const outR = Math.max(-0.95, Math.min(0.95, (keysR + sub + kick + rim + hat + lead * 0.8 + dR * 0.4) * edgeFade));
+
+          view.setInt16(offset, Math.floor(outL * 32767), true);
+          view.setInt16(offset + 2, Math.floor(outR * 32767), true);
+          offset += 4;
+        }
+
+        return URL.createObjectURL(new Blob([buffer], { type: 'audio/wav' }));
+      }
+
+      function syncBgmUI() {
+        const isAudible = !bgm.paused && !bgm.muted && !userMuted;
+        bgmLabel.textContent = isAudible ? 'BGM ON' : 'BGM OFF';
+        bgmToggleBtn.classList.toggle('bg-amberglass', isAudible);
+        bgmToggleBtn.classList.toggle('text-obsidian', isAudible);
+        bgmToggleBtn.classList.toggle('bg-white/15', !isAudible);
+        bgmToggleBtn.classList.toggle('text-cream', !isAudible);
+        eqBars.forEach((bar) => {
+          bar.classList.toggle('bg-obsidian', isAudible);
+          bar.classList.toggle('bg-cream', !isAudible);
+        });
+      }
+
+      function tryStartBgm() {
+        if (userMuted) return;
+        const playPromise = bgm.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+          playPromise
+            .then(() => {
+              syncBgmUI();
+            })
+            .catch(() => {
+              syncBgmUI();
+            });
+        } else {
+          syncBgmUI();
+        }
+      }
+
+      bgm.addEventListener('error', () => {
+        if (!usingFallbackWav) {
+          usingFallbackWav = true;
+          bgm.src = createMelodicRnbWavBlobUrl();
+          bgm.load();
+          tryStartBgm();
+        }
+      });
+
+      bgm.addEventListener('play', syncBgmUI);
+      bgm.addEventListener('pause', syncBgmUI);
+      bgm.addEventListener('volumechange', syncBgmUI);
+
+      bgm.volume = 0.9;
+      bgm.src = './snaptik_7714548533734411540_hd.mp4';
+      tryStartBgm();
+
+      function unlockAudioOnGesture() {
+        if (!userMuted && bgm.paused) {
+          tryStartBgm();
+        }
+        window.removeEventListener('pointerdown', unlockAudioOnGesture);
+        window.removeEventListener('keydown', unlockAudioOnGesture);
+      }
+
+      window.addEventListener('pointerdown', unlockAudioOnGesture, { once: true, passive: true });
+      window.addEventListener('keydown', unlockAudioOnGesture, { once: true });
+
+      bgmToggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (bgm.paused || bgm.muted) {
+          userMuted = false;
+          bgm.muted = false;
+          tryStartBgm();
+        } else {
+          userMuted = true;
+          bgm.pause();
+        }
+        syncBgmUI();
+      });
+
+      /* =========================================================================
+         4. IN-PREVIEW LOCAL MEDIA LOADER (+ MEDIA BUTTON OR PORTRAIT FRAME TAP)
+         ========================================================================= */
+      const localMediaInput = document.getElementById('localMediaInput');
+      const loadMediaBtn = document.getElementById('loadMediaBtn');
+
+      loadMediaBtn.addEventListener('click', () => {
+        localMediaInput.click();
+      });
+
+      localMediaInput.addEventListener('change', (e) => {
+        const files = Array.from(e.target.files || []);
+        files.forEach((file) => {
+          const objUrl = URL.createObjectURL(file);
+          if (file.type.startsWith('image/')) {
+            portraitUrl = objUrl;
+            portraitFailed = false;
+            if (activeAct === 1 || activeAct === 5) {
+              renderAct(activeAct);
+            }
+          } else if (file.type.startsWith('video/') || file.type.startsWith('audio/')) {
+            bgm.pause();
+            usingFallbackWav = true;
+            bgm.src = objUrl;
+            bgm.load();
+            userMuted = false;
+            tryStartBgm();
+          }
+        });
+        localMediaInput.value = '';
+      });
+
+      /* =========================================================================
+         5. 5-ACT CHOREOGRAPHED MOTION STAGE (#stage)
+         ========================================================================= */
+      const ambientGlow = document.getElementById('ambientGlow');
+      const stage = document.getElementById('stage');
+      const trackWrap = document.getElementById('trackWrap');
+      const trackFill = document.getElementById('trackFill');
+      const scrubberThumb = document.getElementById('scrubberThumb');
+      const timeReadout = document.getElementById('timeReadout');
+      const playPauseBtn = document.getElementById('playPauseBtn');
+      const iconPause = document.getElementById('iconPause');
+      const iconPlay = document.getElementById('iconPlay');
+      const replayBtn = document.getElementById('replayBtn');
+
+      let currentSec = 0;
+      let isPlaying = true;
+      let lastTick = null;
+      let activeAct = -1;
+      let canvasRafId = null;
+
+      function getActForTime(sec) {
+        if (sec < 6.0) return 1;
+        if (sec < 13.5) return 2;
+        if (sec < 19.5) return 3;
+        if (sec < 25.0) return 4;
+        return 5;
+      }
+
+      function updateChapterPills(actNum) {
+        document.querySelectorAll('.act-pill').forEach((pill, index) => {
+          const isCurrent = index + 1 === actNum;
+          pill.classList.toggle('bg-amberglass', isCurrent);
+          pill.classList.toggle('text-obsidian', isCurrent);
+          pill.classList.toggle('bg-white/10', !isCurrent);
+          pill.classList.toggle('text-cream', !isCurrent);
+        });
+      }
+
+      function renderAct(actNum) {
+        if (canvasRafId) {
+          cancelAnimationFrame(canvasRafId);
+          canvasRafId = null;
+        }
+
+        updateChapterPills(actNum);
+
+        // ACT 01 (0.0s - 6.0s): IDENTITY
+        if (actNum === 1) {
+          ambientGlow.style.background =
+            'radial-gradient(circle at 22% 28%, rgba(200, 90, 50, 0.36), transparent 55%), radial-gradient(circle at 80% 72%, rgba(230, 157, 53, 0.25), transparent 50%)';
+
+          stage.innerHTML =
+            '<div class="animate-reveal grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-7 items-center">' +
+            '  <div class="md:col-span-5 flex justify-center">' +
+            '    <button id="portraitFrameBtn" type="button" title="Tap untuk memuat foto IMG_4230.jpeg" class="group relative w-48 sm:w-56 rounded-3xl p-1.5 bg-gradient-to-br from-amberglass/80 via-terracotta/70 to-white/15 shadow-[0_24px_60px_rgba(200,90,50,0.28)] text-left cursor-pointer transition-transform active:scale-95">' +
+            '      <div class="relative rounded-[20px] overflow-hidden aspect-[4/5] bg-surface">' +
+            getPortraitHTML(false) +
+            '        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent pointer-events-none"></div>' +
+            '        <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between pointer-events-none">' +
+            '          <div>' +
+            '            <div class="font-semibold text-xs sm:text-sm text-cream leading-tight">Abby Erlangga</div>' +
+            '            <div class="font-mono text-[9px] text-amberglass">06°59\'S 110°25\'E</div>' +
+            '          </div>' +
+            '          <span class="px-2 py-0.5 rounded-full bg-white/15 backdrop-blur-md font-mono text-[9px] text-cream">SEMARANG</span>' +
+            '        </div>' +
+            '      </div>' +
+            '    </button>' +
+            '  </div>' +
+            '  <div class="md:col-span-7 text-center md:text-left space-y-3">' +
+            '    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-terracotta/20 border border-terracotta/45 font-mono text-[10px] text-amberglass uppercase tracking-widest">' +
+            '      <span>01 // PORTFOLIO DOSSIER \'26</span>' +
+            '    </div>' +
+            '    <h1 class="font-serif italic text-cream leading-[1.03] tracking-tight" style="font-size: clamp(2.15rem, 5.2vw, 4rem);">' +
+            '      Abby Erlangga<br />' +
+            '      <span class="not-italic font-sans font-extrabold text-amberglass tracking-tight" style="font-size: clamp(1.35rem, 3.2vw, 2.5rem);">' +
+            '        Satria Perdana' +
+            '      </span>' +
+            '    </h1>' +
+            '    <p class="font-mono text-[11px] sm:text-xs text-amberglass/95 uppercase tracking-wider">' +
+            '      Field Project Supervision &amp; Civil Technical Drafting' +
+            '    </p>' +
+            '    <p class="text-xs sm:text-sm text-neutral-300 leading-relaxed">' +
+            '      Berbasis di <strong class="text-cream">Semarang</strong>. Mengintegrasikan pengawasan konstruksi komersial &amp; perencanaan teknis infrastruktur sumber daya air dengan akselerasi media digital.' +
+            '    </p>' +
+            '    <div class="flex flex-wrap justify-center md:justify-start gap-1.5 pt-1 font-mono text-[10px] text-cream">' +
+            '      <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/10">KARIMATA GC</span>' +
+            '      <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/10">BBWS &amp; IRIGASI</span>' +
+            '      <span class="px-2.5 py-1 rounded-lg bg-white/10 border border-white/10">LENSA CUAN</span>' +
+            '    </div>' +
+            '  </div>' +
+            '</div>';
+
+          document.getElementById('portraitFrameBtn')?.addEventListener('click', () => {
+            localMediaInput.click();
+          });
+          return;
+        }
+
+        // ACT 02 (6.0s - 13.5s): PROYEK & KARIMATA (ALL 6 PROJECTS)
+        if (actNum === 2) {
+          ambientGlow.style.background =
+            'radial-gradient(circle at 25% 25%, rgba(230, 157, 53, 0.32), transparent 55%), radial-gradient(circle at 80% 75%, rgba(200, 90, 50, 0.28), transparent 50%)';
+
+          const infraCards = INFRA_PROJECTS.map(
+            (proj) =>
+              '<button type="button" data-project-id="' +
+              proj.id +
+              '" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-white/15 transition-all cursor-pointer flex flex-col justify-between gap-2">' +
+              '  <div>' +
+              '    <div class="font-mono text-[9px] text-amberglass uppercase tracking-wider">' +
+              proj.code +
+              ' • ' +
+              proj.category +
+              '</div>' +
+              '    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">' +
+              proj.title +
+              '</div>' +
+              '    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">' +
+              proj.shortDesc +
+              '</div>' +
+              '  </div>' +
+              '  <div class="flex flex-wrap gap-1 pt-0.5">' +
+              proj.tools
+                .map(
+                  (t) =>
+                    '<span class="px-1.5 py-0.5 rounded bg-obsidian border border-white/10 font-mono text-[9px] text-amberglass">' +
+                    t +
+                    '</span>'
+                )
+                .join('') +
+              '  </div>' +
+              '</button>'
+          ).join('');
+
+          const ismayaCards = ISMAYA_PROJECTS.map(
+            (proj) =>
+              '<button type="button" data-project-id="' +
+              proj.id +
+              '" class="project-trigger text-left p-3 rounded-2xl bg-surface/95 hover:bg-white/10 border border-terracotta/35 transition-all cursor-pointer flex flex-col justify-between gap-2">' +
+              '  <div>' +
+              '    <div class="font-mono text-[9px] text-terracotta uppercase tracking-wider">' +
+              proj.code +
+              ' • KARIMATA GC</div>' +
+              '    <div class="font-sans font-bold text-xs sm:text-sm text-cream mt-0.5 leading-snug">' +
+              proj.title +
+              '</div>' +
+              '    <div class="text-[11px] text-neutral-400 mt-1 leading-snug">' +
+              proj.shortDesc +
+              '</div>' +
+              '  </div>' +
+              '  <div class="flex flex-wrap gap-1 pt-0.5">' +
+              proj.tools
+                .map(
+                  (t) =>
+                    '<span class="px-1.5 py-0.5 rounded bg-obsidian border border-terracotta/30 font-mono text-[9px] text-cream">' +
+                    t +
+                    '</span>'
+                )
+                .join('') +
+              '  </div>' +
+              '</button>'
+          ).join('');
+
+          stage.innerHTML =
+            '<div class="animate-reveal space-y-3.5">' +
+            '  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-1">' +
+            '    <div>' +
+            '      <span class="inline-block px-2.5 py-0.5 rounded-full bg-amberglass/20 border border-amberglass/45 font-mono text-[10px] text-amberglass uppercase tracking-widest mb-1">' +
+            '        02 // INFRASTRUKTUR &amp; KARIMATA GENERAL CONTRACTOR' +
+            '      </span>' +
+            '      <h2 class="font-serif italic text-cream leading-none" style="font-size: clamp(1.75rem, 4.2vw, 3rem);">' +
+            '        Track Record Proyek' +
+            '      </h2>' +
+            '    </div>' +
+            '    <span class="font-mono text-[10px] text-neutral-400">TAP KARTU UNTUK DETAIL</span>' +
+            '  </div>' +
+            '  <div>' +
+            '    <div class="font-mono text-[9px] text-amberglass uppercase tracking-widest mb-1.5">INFRASTRUKTUR &amp; SUMBER DAYA AIR (DRAFTING, 3D &amp; RAB)</div>' +
+            '    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">' +
+            infraCards +
+            '</div>' +
+            '  </div>' +
+            '  <div>' +
+            '    <div class="font-mono text-[9px] text-terracotta uppercase tracking-widest mb-1.5">ISMAYA GROUP — KOORDINASI &amp; PENGAWASAN BY KARIMATA GC</div>' +
+            '    <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">' +
+            ismayaCards +
+            '</div>' +
+            '  </div>' +
+            '</div>';
+
+          attachProjectTriggers();
+          return;
+        }
+
+        // ACT 03 (13.5s - 19.5s): TECHNICAL STACK
+        if (actNum === 3) {
+          ambientGlow.style.background =
+            'radial-gradient(circle at 75% 25%, rgba(230, 157, 53, 0.3), transparent 55%), radial-gradient(circle at 20% 80%, rgba(200, 90, 50, 0.25), transparent 50%)';
+
+          const toolCards = ENGINEERING_STACK.map(
+            (tool) =>
+              '<div class="relative p-4 rounded-2xl bg-surface/95 border border-amberglass/35 overflow-hidden">' +
+              '  <div class="flex items-center justify-between font-mono text-[9px] text-neutral-400">' +
+              '    <span>' +
+              tool.tag +
+              '</span>' +
+              '    <span class="px-1.5 py-0.5 rounded bg-amberglass/15 text-amberglass font-bold">' +
+              tool.metric +
+              '</span>' +
+              '  </div>' +
+              '  <div class="font-sans font-extrabold text-lg sm:text-xl text-cream mt-1.5">' +
+              tool.name +
+              '</div>' +
+              '  <p class="text-xs text-neutral-300 mt-1.5 leading-relaxed">' +
+              tool.desc +
+              '</p>' +
+              '  <div class="mt-3 pt-2 border-t border-dashed border-white/15 flex items-center justify-between font-mono text-[9px] text-amberglass/80 cad-pulse">' +
+              '    <span>|&lt;--- CAD / BOQ VERIFIED ---&gt;|</span>' +
+              '    <span>+</span>' +
+              '  </div>' +
+              '</div>'
+          ).join('');
+
+          stage.innerHTML =
+            '<div class="animate-reveal space-y-4">' +
+            '  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-1">' +
+            '    <div>' +
+            '      <span class="inline-block px-2.5 py-0.5 rounded-full bg-amberglass/20 border border-amberglass/45 font-mono text-[10px] text-amberglass uppercase tracking-widest mb-1">' +
+            '        03 // ENGINEERING SOFTWARE &amp; COSTING' +
+            '      </span>' +
+            '      <h2 class="font-serif italic text-cream leading-none" style="font-size: clamp(1.85rem, 4.4vw, 3.2rem);">' +
+            '        Technical Drafting &amp; RAB Stack' +
+            '      </h2>' +
+            '    </div>' +
+            '    <span class="font-mono text-[10px] text-amberglass">CAD • 3D • AHSP • BOQ</span>' +
+            '  </div>' +
+            '  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
+            toolCards +
+            '  </div>' +
+            '</div>';
+          return;
+        }
+
+        // ACT 04 (19.5s - 25.0s): DIGITAL & GROWTH
+        if (actNum === 4) {
+          ambientGlow.style.background =
+            'radial-gradient(circle at 28% 30%, rgba(200, 90, 50, 0.34), transparent 55%), radial-gradient(circle at 75% 75%, rgba(230, 157, 53, 0.25), transparent 50%)';
+
+          stage.innerHTML =
+            '<div class="animate-reveal space-y-4">' +
+            '  <div>' +
+            '    <span class="inline-block px-2.5 py-0.5 rounded-full bg-terracotta/25 border border-terracotta/50 font-mono text-[10px] text-amberglass uppercase tracking-widest mb-1">' +
+            '      04 // DIGITAL VENTURE &amp; MARKET ANALYTICS' +
+            '    </span>' +
+            '    <h2 class="font-serif italic text-cream leading-none" style="font-size: clamp(1.85rem, 4.4vw, 3.2rem);">' +
+            '      Content Growth &amp; Market Execution' +
+            '    </h2>' +
+            '  </div>' +
+            '  <div class="grid grid-cols-1 md:grid-cols-3 gap-3">' +
+            '    <div class="p-4 rounded-2xl bg-surface/95 border border-white/15 flex flex-col justify-between gap-2.5">' +
+            '      <div class="flex items-center justify-between">' +
+            '        <span class="px-2 py-0.5 rounded-full bg-amberglass text-obsidian font-mono text-[9px] font-bold uppercase">LENSA CUAN</span>' +
+            '        <span class="font-mono text-[9px] text-neutral-400">CAPCUT PRO</span>' +
+            '      </div>' +
+            '      <div>' +
+            '        <h3 class="font-sans font-bold text-base text-cream">Short-Form Clipping &amp; Repurposing</h3>' +
+            '        <p class="text-xs text-neutral-300 mt-1 leading-relaxed">Produksi klip vertikal TikTok &amp; YouTube Shorts ber-retensi tinggi dari konten podcast panjang.</p>' +
+            '      </div>' +
+            '      <div class="font-mono text-[9px] text-amberglass">TIKTOK • YT SHORTS</div>' +
+            '    </div>' +
+            '    <div class="p-4 rounded-2xl bg-surface/95 border border-white/15 flex flex-col justify-between gap-2.5">' +
+            '      <div class="flex items-center justify-between">' +
+            '        <span class="px-2 py-0.5 rounded-full bg-terracotta/30 border border-terracotta/50 text-cream font-mono text-[9px] font-bold uppercase">B2B GROWTH</span>' +
+            '        <span class="font-mono text-[9px] text-neutral-400">LINKEDIN</span>' +
+            '      </div>' +
+            '      <div>' +
+            '        <h3 class="font-sans font-bold text-base text-cream">B2B Lead Generation</h3>' +
+            '        <p class="text-xs text-neutral-300 mt-1 leading-relaxed">Outbound client acquisition &amp; distribusi konten strategis untuk klien bisnis internasional.</p>' +
+            '      </div>' +
+            '      <div class="font-mono text-[9px] text-amberglass truncate">Abby.growthmedia@gmail.com</div>' +
+            '    </div>' +
+            '    <div class="p-4 rounded-2xl bg-surface/95 border border-white/15 flex flex-col justify-between gap-2.5">' +
+            '      <div class="flex items-center justify-between">' +
+            '        <span class="px-2 py-0.5 rounded-full bg-white/10 border border-white/20 text-amberglass font-mono text-[9px] font-bold uppercase">CRYPTO</span>' +
+            '        <span class="font-mono text-[9px] text-neutral-400">FIBO 0.618</span>' +
+            '      </div>' +
+            '      <div>' +
+            '        <h3 class="font-sans font-bold text-base text-cream">Crypto Market Analysis</h3>' +
+            '        <p class="text-xs text-neutral-300 mt-1 leading-relaxed">Eksekusi Spot &amp; Futures berbasis Fibonacci retracement serta Order Book Heatmap.</p>' +
+            '      </div>' +
+            '      <div class="w-full h-11 rounded-xl bg-obsidian border border-white/10 overflow-hidden">' +
+            '        <canvas id="orderbookCanvas" class="w-full h-full block"></canvas>' +
+            '      </div>' +
+            '    </div>' +
+            '  </div>' +
+            '</div>';
+
+          startOrderbookCanvas();
+          return;
+        }
+
+        // ACT 05 (25.0s - 30.0s): FINALE BENTO SUMMARY
+        if (actNum === 5) {
+          ambientGlow.style.background =
+            'radial-gradient(circle at 50% 25%, rgba(230, 157, 53, 0.3), transparent 60%)';
+
+          const projectPills = ALL_PROJECTS.map(
+            (item) =>
+              '<button type="button" data-project-id="' +
+              item.id +
+              '" class="project-trigger text-left p-2.5 rounded-2xl bg-obsidian/90 hover:bg-white/10 border border-white/10 transition-colors cursor-pointer">' +
+              '  <div class="font-mono text-[9px] text-amberglass uppercase">' +
+              item.code +
+              ' • ' +
+              item.category +
+              '</div>' +
+              '  <div class="font-sans font-bold text-xs text-cream mt-0.5 leading-snug">' +
+              item.title +
+              '</div>' +
+              '</button>'
+          ).join('');
+
+          stage.innerHTML =
+            '<div class="animate-reveal rounded-3xl bg-surface/95 border border-white/15 p-4 sm:p-6 shadow-2xl space-y-4">' +
+            '  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3.5">' +
+            '    <div class="flex items-center gap-3">' +
+            '      <div class="w-12 h-12 rounded-2xl overflow-hidden border border-amberglass/60 shrink-0">' +
+            getPortraitHTML(true) +
+            '      </div>' +
+            '      <div>' +
+            '        <div class="font-mono text-[10px] text-amberglass uppercase tracking-widest">COMPLETE DOSSIER // SEMARANG</div>' +
+            '        <h2 class="font-serif italic text-2xl sm:text-3xl text-cream leading-tight">Abby Erlangga Satria Perdana</h2>' +
+            '      </div>' +
+            '    </div>' +
+            '    <div class="flex flex-wrap items-center gap-2">' +
+            '      <button id="copyEmailAction" type="button" class="px-3 py-1.5 rounded-full bg-amberglass hover:bg-cream text-obsidian font-mono text-[10px] font-bold transition-colors cursor-pointer">' +
+            '        📋 Abby.growthmedia@gmail.com' +
+            '      </button>' +
+            '      <button id="finaleDeployAction" type="button" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-amberglass hover:text-obsidian text-cream font-mono text-[10px] font-bold transition-colors cursor-pointer">' +
+            '        ▲ Deploy Vercel' +
+            '      </button>' +
+            '    </div>' +
+            '  </div>' +
+            '  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">' +
+            projectPills +
+            '  </div>' +
+            '  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10">' +
+            '    <div class="flex flex-wrap gap-1.5 font-mono text-[10px]">' +
+            '      <span class="px-2 py-0.5 rounded bg-terracotta/20 text-cream border border-terracotta/40">Karimata GC</span>' +
+            '      <span class="px-2 py-0.5 rounded bg-amberglass/15 text-amberglass border border-amberglass/30">AutoCAD</span>' +
+            '      <span class="px-2 py-0.5 rounded bg-amberglass/15 text-amberglass border border-amberglass/30">SketchUp</span>' +
+            '      <span class="px-2 py-0.5 rounded bg-amberglass/15 text-amberglass border border-amberglass/30">AutoRAB</span>' +
+            '      <span class="px-2 py-0.5 rounded bg-amberglass/15 text-amberglass border border-amberglass/30">RAB Excel</span>' +
+            '    </div>' +
+            '    <span class="font-mono text-[10px] text-neutral-400">Lensa Cuan • B2B LinkedIn • Crypto</span>' +
+            '  </div>' +
+            '</div>';
+
+          attachProjectTriggers();
+
+          document.getElementById('copyEmailAction')?.addEventListener('click', (e) => {
+            copyTextFallback('Abby.growthmedia@gmail.com');
+            e.currentTarget.textContent = '✓ Email Copied!';
+          });
+          document.getElementById('finaleDeployAction')?.addEventListener('click', openVercelModal);
+        }
+      }
+
+      /* =========================================================================
+         6. ORDER BOOK HEATMAP MINI CANVAS
+         ========================================================================= */
+      function startOrderbookCanvas() {
+        const canvas = document.getElementById('orderbookCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        function render(now) {
+          try {
+            const rect = canvas.getBoundingClientRect();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const w = rect.width;
+            const h = rect.height;
+            ctx.clearRect(0, 0, w, h);
+
+            const t = now * 0.003;
+            const cols = 24;
+            const colW = w / cols;
+            for (let i = 0; i < cols; i++) {
+              const amp = 0.25 + 0.65 * Math.abs(Math.sin(i * 0.48 + t));
+              const barH = h * amp;
+              ctx.fillStyle =
+                i % 6 === 0 ? 'rgba(230, 157, 53, 0.8)' : 'rgba(200, 90, 50, 0.45)';
+              ctx.fillRect(i * colW + 2, h - barH, Math.max(2, colW - 4), barH);
+            }
+          } catch (_) {}
+
+          canvasRafId = requestAnimationFrame(render);
+        }
+        canvasRafId = requestAnimationFrame(render);
+      }
+
+      /* =========================================================================
+         7. PROJECT DETAIL MODAL & VERCEL DEPLOY MODAL
+         ========================================================================= */
+      const detailModal = document.getElementById('detailModal');
+      const detailTag = document.getElementById('detailTag');
+      const detailTitle = document.getElementById('detailTitle');
+      const detailBody = document.getElementById('detailBody');
+      const detailChips = document.getElementById('detailChips');
+      const closeDetailBtn = document.getElementById('closeDetailBtn');
+      let wasPlayingBeforeDetail = false;
+
+      function closeDetailModal() {
+        detailModal.classList.add('hidden');
+        detailModal.classList.remove('flex');
+        if (wasPlayingBeforeDetail && currentSec < 30) {
+          setPlaybackState(true);
+        }
+      }
+
+      function attachProjectTriggers() {
+        document.querySelectorAll('.project-trigger').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-project-id');
+            const found = ALL_PROJECTS.find((p) => p.id === id);
+            if (!found) return;
+
+            wasPlayingBeforeDetail = isPlaying;
+            if (isPlaying) setPlaybackState(false);
+
+            detailTag.textContent = found.subtitle;
+            detailTitle.textContent = found.title;
+            detailBody.textContent = found.summary;
+            detailChips.innerHTML = found.tools
+              .map(
+                (t) =>
+                  '<span class="px-2.5 py-1 rounded-lg bg-obsidian border border-amberglass/40 text-amberglass">' +
+                  t +
+                  '</span>'
+              )
+              .join('');
+            detailModal.classList.remove('hidden');
+            detailModal.classList.add('flex');
+          });
+        });
+      }
+
+      closeDetailBtn.addEventListener('click', closeDetailModal);
+      detailModal.addEventListener('click', (e) => {
+        if (e.target === detailModal) closeDetailModal();
+      });
+
+      const vercelModal = document.getElementById('vercelModal');
+      const openVercelBtn = document.getElementById('openVercelBtn');
+      const closeVercelBtn = document.getElementById('closeVercelBtn');
+      const downloadIndexBtn = document.getElementById('downloadIndexBtn');
+      const downloadStatus = document.getElementById('downloadStatus');
+
+      function openVercelModal() {
+        vercelModal.classList.remove('hidden');
+        vercelModal.classList.add('flex');
+      }
+      function closeVercelModal() {
+        vercelModal.classList.add('hidden');
+        vercelModal.classList.remove('flex');
+      }
+
+      openVercelBtn.addEventListener('click', openVercelModal);
+      closeVercelBtn.addEventListener('click', closeVercelModal);
+      vercelModal.addEventListener('click', (e) => {
+        if (e.target === vercelModal) closeVercelModal();
+      });
+
+      downloadIndexBtn.addEventListener('click', () => {
+        const docHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+
+        downloadStatus.classList.remove('hidden');
+        setTimeout(() => downloadStatus.classList.add('hidden'), 3000);
+      });
+
+      function copyTextFallback(text) {
+        const el = document.createElement('textarea');
+        el.value = text;
+        el.style.position = 'fixed';
+        el.style.opacity = '0';
+        document.body.appendChild(el);
+        el.select();
+        try {
+          document.execCommand('copy');
+        } catch (_) {}
+        document.body.removeChild(el);
+      }
+
+      /* =========================================================================
+         8. MASTER 30-SECOND TIMELINE & POINTER SCRUBBER
+         ========================================================================= */
+      function syncTimelineUI(sec) {
+        const act = getActForTime(sec);
+        if (act !== activeAct) {
+          activeAct = act;
+          renderAct(act);
+        }
+        const pct = Math.max(0, Math.min(100, (sec / 30) * 100));
+        timeReadout.textContent = sec.toFixed(1).padStart(4, '0') + 's / 30.0s';
+        trackFill.style.width = pct + '%';
+        scrubberThumb.style.left = pct + '%';
+        trackWrap.setAttribute('aria-valuenow', sec.toFixed(1));
+      }
+
+      function setPlaybackState(play) {
+        isPlaying = play;
+        iconPause.classList.toggle('hidden', !isPlaying);
+        iconPlay.classList.toggle('hidden', isPlaying);
+        if (isPlaying) {
+          lastTick = performance.now();
+          if (!userMuted && bgm.paused) tryStartBgm();
+        }
+      }
+
+      function jumpToSec(sec) {
+        currentSec = Math.max(0, Math.min(30, sec));
+        if (bgm.readyState >= 1 && Number.isFinite(bgm.duration) && bgm.duration > 0) {
+          bgm.currentTime = currentSec % bgm.duration;
+        }
+        syncTimelineUI(currentSec);
+      }
+
+      // Pointer Scrubbing on .track-wrap
+      let isScrubbing = false;
+
+      function scrubFromClientX(clientX) {
+        const rect = trackWrap.getBoundingClientRect();
+        if (rect.width <= 0) return;
+        const ratio = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        jumpToSec(ratio * 30.0);
+      }
+
+      trackWrap.addEventListener('pointerdown', (e) => {
+        isScrubbing = true;
+        trackWrap.setPointerCapture(e.pointerId);
+        scrubFromClientX(e.clientX);
+      });
+
+      trackWrap.addEventListener('pointermove', (e) => {
+        if (!isScrubbing) return;
+        scrubFromClientX(e.clientX);
+      });
+
+      function endScrub(e) {
+        if (!isScrubbing) return;
+        isScrubbing = false;
+        try {
+          trackWrap.releasePointerCapture(e.pointerId);
+        } catch (_) {}
+      }
+
+      trackWrap.addEventListener('pointerup', endScrub);
+      trackWrap.addEventListener('pointercancel', endScrub);
+
+      // Defensive Animation Loop
+      function frameLoop(now) {
+        try {
+          if (lastTick === null) lastTick = now;
+          const dt = Math.min(0.05, (now - lastTick) / 1000);
+          lastTick = now;
+
+          if (isPlaying && !isScrubbing) {
+            currentSec += dt;
+            if (currentSec >= 30.0) {
+              currentSec = 30.0;
+              syncTimelineUI(currentSec);
+              setPlaybackState(false);
+            } else {
+              syncTimelineUI(currentSec);
+            }
+          }
+
+          if (!bgm.paused && !bgm.muted && !userMuted) {
+            const phase = bgm.currentTime * 10.4;
+            eqBars[0].style.height = 4 + Math.abs(Math.sin(phase)) * 7 + 'px';
+            eqBars[1].style.height = 4 + Math.abs(Math.cos(phase * 1.3)) * 8 + 'px';
+            eqBars[2].style.height = 3 + Math.abs(Math.sin(phase * 1.7 + 0.8)) * 7 + 'px';
+          } else {
+            eqBars.forEach((bar) => {
+              bar.style.height = '3px';
+            });
+          }
+        } catch (err) {
+          console.error('Timeline tick error:', err);
+        }
+
+        requestAnimationFrame(frameLoop);
+      }
+
+      playPauseBtn.addEventListener('click', () => {
+        if (currentSec >= 30 && !isPlaying) {
+          jumpToSec(0);
+          setPlaybackState(true);
+        } else {
+          setPlaybackState(!isPlaying);
+        }
+      });
+
+      replayBtn.addEventListener('click', () => {
+        jumpToSec(0);
+        setPlaybackState(true);
+      });
+
+      document.querySelectorAll('.act-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const seekTarget = parseFloat(pill.getAttribute('data-seek') || '0');
+          jumpToSec(seekTarget);
+          setPlaybackState(true);
+        });
+      });
+
+      // Immediate Boot
+      syncTimelineUI(0);
+      requestAnimationFrame(frameLoop);
+    })();
+  </script>
+
+</body></html>
